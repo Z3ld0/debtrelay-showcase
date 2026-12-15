@@ -1,0 +1,182 @@
+.drui-payment-dialog {
+  width: min(calc(100vw - 32px), 480px);
+  max-width: 480px;
+  max-height: min(86dvh, 760px);
+  overflow: auto;
+  padding: 0;
+  border: 1px solid #2a2d37;
+  border-radius: 18px;
+  background: #0d0e13;
+  color: #f5f6fa;
+  box-shadow: 0 28px 90px rgb(0 0 0 / 0.58);
+  font-family: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+}
+
+.drui-payment-dialog::backdrop {
+  background: rgb(0 0 0 / 0.72);
+}
+
+.drui-payment-form {
+  display: grid;
+  gap: 17px;
+  padding: 0 20px 20px;
+}
+
+.drui-payment-head {
+  min-height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0 -20px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #252832;
+}
+
+.drui-payment-head > div {
+  min-width: 0;
+}
+
+.drui-payment-head h2 {
+  margin: 0;
+  color: #f5f6fa;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.drui-payment-head p {
+  margin: 4px 0 0;
+  color: #a4a9b5;
+  font-size: 12px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.drui-payment-fields {
+  display: grid;
+  gap: 14px;
+}
+
+.drui-payment-field {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  color: #e1e3e9;
+  font-size: 13px;
+  font-weight: 580;
+}
+
+.drui-payment-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1px solid #2b2f3a;
+  border-radius: 10px;
+  background: #111319;
+  color: #f3f4f8;
+  font: inherit;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-payment-field input[type='date'] {
+  color-scheme: dark;
+}
+
+.drui-payment-field input:focus-visible {
+  border-color: #6688ed;
+  outline: 2px solid #85a5ff;
+  outline-offset: 2px;
+}
+
+.drui-payment-field input[aria-invalid='true'] {
+  border-color: #eb737c;
+}
+
+.drui-payment-field > span > span[aria-hidden='true'] {
+  color: #a7adba;
+  font-weight: 500;
+}
+
+.drui-payment-field em {
+  margin-left: 4px;
+  color: #9ba2b1;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.drui-payment-field > small {
+  color: #a3a9b6;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.drui-payment-estimate {
+  padding: 13px 14px;
+  border: 1px solid #2c3447;
+  border-radius: 12px;
+  background: #111621;
+}
+
+.drui-payment-estimate > strong {
+  display: block;
+  color: #dce5ff;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.drui-payment-estimate > p {
+  margin: 5px 0 0;
+  color: #b5bdd0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.drui-payment-error {
+  margin: -3px 0 0;
+  color: #ff929a;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.drui-payment-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  padding-top: 1px;
+}
+
+.drui-payment-actions .drui-button {
+  min-width: 104px;
+  min-height: 44px;
+}
+
+.drui-payment-dialog :focus-visible {
+  outline: 2px solid #85a5ff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 420px) {
+  .drui-payment-dialog {
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    border-radius: 16px;
+  }
+
+  .drui-payment-form { gap: 14px; padding: 0 16px 16px; }
+  .drui-payment-head { margin-inline: -16px; padding-inline: 16px; }
+  .drui-payment-actions .drui-button { flex: 1; min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drui-payment-dialog *,
+  .drui-payment-dialog *::before,
+  .drui-payment-dialog *::after { scroll-behavior: auto !important; }
+}

@@ -1,0 +1,122 @@
+.restore-status, .windfall-link {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 16px;
+  text-align: left;
+  background: #080f20;
+  border: 1px solid #203763;
+  border-radius: 13px;
+  padding: 11px 18px;
+  color: #d8e6ff;
+  font-size: 15px;
+  font-weight: 580;
+}
+.restore-status button, .windfall-link svg:last-child { margin-left: auto; color: #92baff; }
+.windfall-link:hover { border-color: #437cf1; background: #0a1731; }
+.modal.windfall {
+  width: min(970px,100% - 24px);
+  background: #090a0e;
+  overflow-wrap: anywhere;
+  max-height: calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+}
+.windfall .modal-head { margin-bottom: 12px; }
+.windfall-context { display: block; margin-top: 5px; color: #a6c4ff; font-size: 13px; font-weight: 550; }
+.windfall h2 { font-size: clamp(21px, 3vw, 26px); text-wrap: balance; }
+.windfall-plan { display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: space-between; color: #a6c4ff; font-size: 14px; }
+.windfall-plan b { color: white; margin-left: 4px; }
+.windfall p { font-size: 14px; margin: 8px 0 0; }
+.windfall p[role=alert], .windfall .windfall-left { color: #ffce94; }
+.windfall-fields {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto;
+  gap: 12px;
+  align-items: end;
+  margin: 18px 0 12px;
+}
+.windfall-fields label { min-width: 0; font-size: 13px; font-weight: 540; color: #c9cdd9; }
+.windfall-fields input {
+  display: block;
+  appearance: none;
+  margin-top: 6px;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid #393f4d;
+  background: #000;
+  color: white;
+  padding: 0 12px;
+  font-size: 16px;
+}
+.windfall-fields input::-webkit-date-and-time-value { text-align: left; margin: 0; }
+.windfall-fields .action { min-height: 44px; padding: 0 24px; }
+.windfall .switch { width: 100%; }
+.windfall .switch button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  min-height: 37px;
+}
+.windfall .switch button[aria-pressed=true] { background: #102650; box-shadow: inset 0 0 0 1px #2d579e; }
+.windfall .windfall-method, .windfall-results > p { font-size: 13px; color: #adb4c4; margin-top: 12px; }
+.windfall-results { margin-top: 18px; }
+.windfall-results section {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr .91fr 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 16px;
+}
+.windfall-results dl { display: contents; }
+.windfall-results dl > div { margin: 0; }
+.windfall-results h3 { font-size: 16px; font-weight: 600; }
+.windfall-results dt, .windfall-results small { font-size: 12.5px; color: #adb4c4; line-height: 1.4; }
+.windfall-results dd { line-height: 1.26; font-weight: 600; }
+.windfall-results section p { grid-column: 1 / -1; margin: 0; color: #ffce94; }
+.windfall-results small { display: block; font-weight: 440; margin-top: 4px; }
+.windfall-base { background: #151820; border-radius: 12px; }
+.windfall-base h3 { color: #cdd3e0; }
+.windfall-option { border-bottom: 1px solid #262b36; }
+.windfall-option dl > div:not(:last-child) dd { font-size: 18px; color: #98beff; }
+@media (max-width: 740px) {
+  .windfall-results section { grid-template-columns: 1fr 1fr; padding: 15px 12px; }
+  .windfall-results section > :first-child, .windfall-results dl > div:last-child { grid-column: 1 / -1; }
+  .windfall-results dl > div:last-child dd, .windfall-results .windfall-option > div {
+    display: flex; gap: 2px 10px; align-items: baseline; justify-content: space-between; flex-wrap: wrap;
+  }
+  .windfall-results small { margin-top: 2px; }
+  .windfall-results .windfall-left { flex-basis: 100%; }
+  .windfall .modal-inner { padding: 16px; }
+  .windfall .modal-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    margin: -16px -16px 12px;
+    padding: 14px 16px;
+    background: #090a0e;
+    border-bottom: 1px solid var(--line);
+  }
+  .windfall :is(input,button) { scroll-margin-top: 120px; }
+  .windfall-link { padding: 12px 14px; font-size: 14px; gap: 10px; }
+  .windfall-link svg:first-child { width: 30px; }
+}
+@media (max-width: 550px) {
+  .windfall-fields { grid-template-columns: minmax(0,1fr) minmax(0,1.16fr); gap: 10px; }
+  .windfall-fields input { padding-inline: 7px; }
+  .windfall-fields .action { grid-column: 1/-1; }
+  .windfall .switch button { flex-direction: column; font-size: 12px; padding: 5px 3px; gap: 3px; }
+  .windfall p { font-size: 13px; }
+  .windfall .windfall-method { font-size: 12.5px; }
+  .windfall-results section { padding-inline: 10px; }
+  .windfall-option dl > div:not(:last-child) dd { font-size: 16px; }
+}
+@media (max-width: 370px) {
+  .windfall-fields { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-height: 500px) {
+  .windfall .modal-head { position: static; }
+}

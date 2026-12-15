@@ -1,0 +1,21 @@
+{
+  "name": "DebtRelay",
+  "author": "Yediel Cojuc",
+  "path": "/herramientas/debtrelay/",
+  "icon": "/herramientas/debtrelay/icon-512.png",
+  "free": true,
+  "locales": {
+    "en-CA": {
+      "subtitle": "Debt payoff simulator",
+      "description": "Compare snowball, avalanche and hybrid payment plans using the same monthly budget. See the interest, repayment time and first debt paid off, then download the schedule."
+    },
+    "es-MX": {
+      "subtitle": "Simulador para liquidar deudas",
+      "description": "Compara bola de nieve, avalancha e híbrida con el mismo presupuesto mensual. Consulta los intereses, el plazo y la primera deuda que liquidarías. Descarga el calendario de pagos."
+    },
+    "fr-CA": {
+      "subtitle": "Simulateur de remboursement des dettes",
+      "description": "Comparez les méthodes boule de neige, avalanche et hybride à budget mensuel égal. Consultez les intérêts, la durée et la première dette remboursée, puis téléchargez le calendrier des paiements."
+    }
+  }
+}

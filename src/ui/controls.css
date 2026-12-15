@@ -1,0 +1,955 @@
+.drui-header,
+.drui-header *,
+.drui-controls,
+.drui-controls *,
+.drui-dialog,
+.drui-dialog * {
+  box-sizing: border-box;
+}
+
+.drui-header {
+  width: 100%;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: #f5f6fa;
+  font-family: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+}
+
+.drui-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  min-height: 44px;
+  color: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+}
+
+.drui-brand-mark {
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.drui-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  min-width: 0;
+}
+
+.drui-header-actions button,
+.drui-language-wrap select {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: transparent;
+  color: #d7d9e1;
+  font: inherit;
+  font-size: 13px;
+}
+
+.drui-header-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px;
+  cursor: pointer;
+  transition: background-color 130ms ease, border-color 130ms ease, color 130ms ease;
+}
+
+.drui-header-actions button:hover:not(:disabled) {
+  border-color: #292c35;
+  background: #111319;
+  color: #fff;
+}
+
+.drui-header-actions button:disabled {
+  color: #9ba0ad;
+  cursor: default;
+}
+
+.drui-language-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 146px;
+  min-height: 44px;
+  color: #aeb2bd;
+}
+
+.drui-language-wrap select {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  padding: 0 29px 0 11px;
+  appearance: none;
+  cursor: pointer;
+  color: transparent;
+}
+
+.drui-language-value {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  max-width: calc(100% - 26px);
+  overflow: hidden;
+  margin-left: 11px;
+  color: #d7d9e1;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.drui-locale-short {
+  display: none;
+}
+
+.drui-language-wrap > svg {
+  position: absolute;
+  z-index: 1;
+  right: 9px;
+  pointer-events: none;
+}
+
+.drui-language-wrap:has(select:hover),
+.drui-language-wrap:has(select:focus-visible) {
+  border-radius: 11px;
+  border-color: #292c35;
+  background: #111319;
+  color: #fff;
+}
+
+.drui-language-wrap option {
+  background: #111319;
+  color: #fff;
+}
+
+.drui-header-button.drui-currency-button {
+  min-width: 72px;
+  border-color: #252832;
+  background: #0b0c10;
+  color: #f3f4f7;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-header-button.drui-install-button {
+  border-color: #353941;
+  background: #12141a;
+  color: #fff;
+  font-weight: 650;
+}
+
+.drui-header-button.drui-install-button:hover:not(:disabled) {
+  border-color: #5b88ff;
+  background: #245be8;
+}
+
+.drui-header-button.drui-install-button:disabled {
+  border-color: #282c36;
+  background: #171a21;
+  color: #aeb2bd;
+}
+
+.drui-header-actions :focus-visible,
+.drui-controls :focus-visible,
+.drui-dialog :focus-visible {
+  outline: 2px solid #85a5ff;
+  outline-offset: 2px;
+}
+
+.drui-controls {
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #24262e;
+  border-radius: 18px;
+  background: #0b0c10;
+  color: #f4f5f8;
+  box-shadow: 0 18px 38px rgb(0 0 0 / 0.12);
+  font-family: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+}
+
+.drui-controls-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.drui-controls-head > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.drui-controls-head h2 {
+  margin: 0;
+  color: #f7f8fb;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.drui-debt-count {
+  display: inline-flex;
+  min-width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  border: 1px solid #272a33;
+  border-radius: 7px;
+  color: #aeb3bf;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-add-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 11px;
+  border: 1px solid #245df5;
+  border-radius: 10px;
+  background: #245df5;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 130ms ease, border-color 130ms ease;
+}
+
+.drui-add-button:hover {
+  border-color: #5b88ff;
+  background: #245be8;
+}
+
+.drui-debt-list {
+  display: grid;
+  gap: 7px;
+}
+
+.drui-debt-row {
+  width: 100%;
+  min-height: 68px;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  border: 1px solid #20232b;
+  border-radius: 13px;
+  background: #101116;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 130ms ease, background-color 130ms ease;
+}
+
+.drui-debt-row:hover {
+  border-color: #373b47;
+  background: #14161d;
+}
+
+.drui-debt-icon {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #2a2d38;
+  border-radius: 11px;
+  background: #131f3d;
+  color: #86aaff;
+}
+
+.drui-debt-icon-car { background: #0e212d; color: #7ad5ff; }
+.drui-debt-icon-loan { background: #211832; color: #c1a4ff; }
+.drui-debt-icon-store { color: #d0bba6; }
+
+.drui-debt-copy {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.drui-debt-copy strong {
+  overflow: hidden;
+  color: #f0f1f5;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.drui-debt-copy small {
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  color: #a0a6b3;
+  font-size: 11.5px;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-debt-balance {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 5px;
+  color: #eceef3;
+  font-size: 13px;
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.drui-row-currency,
+.drui-currency-code {
+  color: #8e94a2;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.035em;
+}
+
+.drui-totals-block {
+  margin-top: 14px;
+  padding: 14px 1px 13px;
+  border-bottom: 1px solid #24262e;
+}
+
+.drui-total-line,
+.drui-budget-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 12px;
+}
+
+.drui-total-line > span,
+.drui-budget-line > span {
+  color: #a7abb6;
+  font-size: 13px;
+}
+
+.drui-total-line > strong {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  color: #f4f5f8;
+  font-size: 15px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-extra-block,
+.drui-threshold-block {
+  padding: 14px 0 12px;
+}
+
+.drui-field-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.drui-field-heading > label,
+.drui-date-field > label {
+  color: #dfe1e7;
+  font-size: 13px;
+  font-weight: 580;
+}
+
+.drui-amount-input {
+  width: min(46%, 148px);
+  min-width: 110px;
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid #2a2d37;
+  border-radius: 9px;
+  background: #111319;
+  color: #f7f8fb;
+  font: inherit;
+  font-size: 13px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-amount-input:focus,
+.drui-field input:focus,
+.drui-search-field input:focus,
+.drui-date-field input:focus {
+  border-color: #537cf0;
+}
+
+.drui-amount-input[aria-invalid='true'],
+.drui-field input[aria-invalid='true'] {
+  border-color: #ef6d76;
+}
+
+.drui-range {
+  width: 100%;
+  height: 44px;
+  display: block;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.drui-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #3675ff var(--fill), #343846 var(--fill));
+}
+
+.drui-range::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #3675ff var(--fill), #343846 var(--fill));
+}
+
+.drui-range::-webkit-slider-thumb {
+  width: 16px;
+  height: 16px;
+  margin-top: -6px;
+  appearance: none;
+  border: 2px solid #dfe7ff;
+  border-radius: 50%;
+  background: #245df5;
+  box-shadow: 0 0 0 3px rgb(50 107 255 / 0.18);
+}
+
+.drui-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #dfe7ff;
+  border-radius: 50%;
+  background: #245df5;
+  box-shadow: 0 0 0 3px rgb(50 107 255 / 0.18);
+}
+
+.drui-field-hint {
+  margin: 5px 0 0;
+  color: #858b99;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.drui-error {
+  display: block;
+  margin: 5px 0 0;
+  color: #ff8991;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.drui-budget-line {
+  position: relative;
+  margin: 0 0 13px;
+  padding: 12px 13px;
+  border: 1px solid #282c36;
+  border-radius: 12px;
+  background: #111319;
+}
+
+.drui-budget-line > strong {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-budget-line > small {
+  grid-column: 1 / -1;
+  margin-top: 5px;
+  color: #7f8592;
+  font-size: 11px;
+}
+
+.drui-date-field {
+  display: grid;
+  gap: 7px;
+  margin: 13px 0;
+}
+
+.drui-date-field input,
+.drui-field input,
+.drui-search-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid #292d37;
+  border-radius: 10px;
+  background: #111319;
+  color: #f2f3f7;
+  font: inherit;
+  font-size: 13px;
+}
+
+.drui-date-field input {
+  color-scheme: dark;
+}
+
+.drui-advanced {
+  margin-top: 1px;
+  border-top: 1px solid #24262e;
+}
+
+.drui-advanced summary {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #aeb3bf;
+  font-size: 11px;
+  font-weight: 550;
+  list-style: none;
+  cursor: pointer;
+}
+
+.drui-advanced summary::-webkit-details-marker { display: none; }
+.drui-advanced[open] summary > svg { transform: rotate(180deg); }
+
+.drui-advanced summary > svg {
+  color: #858b99;
+  transition: transform 140ms ease;
+}
+
+.drui-dialog {
+  width: min(100% - 32px, 480px);
+  max-height: min(84dvh, 720px);
+  overflow: auto;
+  padding: 0;
+  border: 1px solid #292c35;
+  border-radius: 18px;
+  background: #0d0e13;
+  color: #f5f6fa;
+  box-shadow: 0 28px 90px rgb(0 0 0 / 0.58);
+  font-family: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+}
+
+.drui-dialog::backdrop {
+  background: rgb(0 0 0 / 0.72);
+}
+
+.drui-dialog-head {
+  min-height: 73px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border-bottom: 1px solid #252832;
+}
+
+.drui-dialog-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.drui-dialog-head h2 {
+  margin: 0;
+  color: #f5f6fa;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.drui-dialog-head p {
+  margin: 4px 0 0;
+  color: #969ba8;
+  font-size: 11px;
+}
+
+.drui-dialog-head p strong { color: #e5e7ed; }
+
+.drui-icon-button {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #2b2e38;
+  border-radius: 10px;
+  background: #14161d;
+  color: #c9ccd5;
+  cursor: pointer;
+}
+
+.drui-icon-button:hover {
+  background: #1c1f28;
+  color: #fff;
+}
+
+.drui-back-button { margin-right: -5px; }
+
+.drui-dialog-body {
+  display: grid;
+  gap: 15px;
+  padding: 16px 18px 18px;
+}
+
+.drui-search-field {
+  display: block;
+}
+
+.drui-search-field input {
+  min-height: 44px;
+  background: #111319;
+}
+
+.drui-currency-list {
+  max-height: min(48dvh, 410px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #232630;
+  border-radius: 12px;
+  background: #101116;
+}
+
+.drui-currency-option {
+  width: 100%;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 12px;
+  border: 0;
+  border-bottom: 1px solid #20222a;
+  background: transparent;
+  color: #d9dbe2;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.drui-currency-option:last-child { border-bottom: 0; }
+.drui-currency-option:hover,
+.drui-currency-option[aria-pressed='true'] { background: #191c25; color: #fff; }
+.drui-currency-option strong { color: #aeb4c2; font-size: 11px; font-variant-numeric: tabular-nums; }
+.drui-currency-option.is-current strong { color: #8aabff; }
+
+.drui-empty {
+  margin: 0;
+  padding: 20px 14px;
+  color: #959aa6;
+  font-size: 13px;
+  text-align: center;
+}
+
+.drui-choice-group {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.drui-choice {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #292d37;
+  border-radius: 12px;
+  background: #111319;
+  cursor: pointer;
+}
+
+.drui-choice:has(input:checked) {
+  border-color: #426fef;
+  background: #111725;
+}
+
+.drui-choice input {
+  width: 17px;
+  height: 17px;
+  margin: 1px 0 0;
+  accent-color: #245df5;
+}
+
+.drui-choice > span {
+  display: grid;
+  gap: 4px;
+}
+
+.drui-choice strong {
+  color: #e7e9ef;
+  font-size: 13px;
+  font-weight: 620;
+  line-height: 1.35;
+}
+
+.drui-choice small {
+  color: #9298a6;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.drui-form-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.drui-conversion-direction {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 11px;
+  border: 1px solid #292d37;
+  border-radius: 10px;
+  background: #111319;
+  color: #dbe3fb;
+  font-size: 13px;
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+}
+
+.drui-field {
+  display: grid;
+  gap: 6px;
+  color: #dfe1e7;
+  font-size: 11px;
+  font-weight: 550;
+}
+
+.drui-field input { color: #f3f4f8; }
+
+.drui-field-hint + .drui-form-stack { margin-top: -6px; }
+
+.drui-suffix-input {
+  position: relative;
+  display: block;
+}
+
+.drui-suffix-input input { padding-right: 31px; }
+
+.drui-suffix-input > span {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  color: #8f95a2;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.drui-dialog-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 2px;
+}
+
+.drui-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 13px;
+  border: 1px solid #30333d;
+  border-radius: 10px;
+  background: #171920;
+  color: #e0e2e9;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 620;
+  cursor: pointer;
+}
+
+.drui-button:hover { background: #20232c; }
+.drui-button-primary { border-color: #245df5; background: #245df5; color: #fff; }
+.drui-button-primary:hover { border-color: #5b88ff; background: #245be8; }
+.drui-button-danger { border-color: #513036; background: #24171b; color: #ff9ca3; }
+.drui-button-danger:hover { background: #321c22; }
+
+.drui-debt-actions {
+  justify-content: space-between;
+  padding-top: 5px;
+}
+
+.drui-delete-confirm {
+  display: grid;
+  gap: 5px;
+  padding: 11px 12px;
+  border: 1px solid #513036;
+  border-radius: 11px;
+  background: #21161a;
+}
+
+.drui-delete-confirm strong {
+  color: #f4dce0;
+  font-size: 13px;
+  font-weight: 620;
+}
+
+.drui-delete-confirm small {
+  color: #bd969b;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.drui-delete-confirm .drui-button { justify-self: start; min-height: 36px; margin-top: 3px; }
+
+.drui-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.drui-fold { display: none; }
+.drui-field-hint { font-size: 12px; color: #a6abb8; }
+.drui-budget-line > strong { font-size: 16px; }
+.drui-advanced summary { font-size: 13px; }
+.drui-choice-group { min-width: 0; }
+.drui-choice small { font-size: 12px; }
+.drui-debt-balance, .drui-total-line > strong, .drui-budget-line > strong { overflow-wrap: anywhere; white-space: normal; min-width: 0; }
+.drui-debt-list { grid-template-columns: minmax(0,1fr); }
+.drui-debt-item { display: grid; min-width: 0; gap: 6px; }
+.drui-debt-quick-actions { display: flex; min-width: 0; gap: 7px; padding: 0 2px 1px; }
+.drui-debt-action {
+  min-width: 0;
+  min-height: 44px;
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 9px;
+  border: 1px solid #2d3443;
+  border-radius: 10px;
+  background: #11151e;
+  color: #cbd7f3;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 130ms ease, background-color 130ms ease, color 130ms ease;
+}
+.drui-debt-action:hover { border-color: #4b6bb6; background: #171e2d; color: #fff; }
+.drui-debt-action svg { flex: 0 0 auto; color: #91b0ff; }
+.drui-debt-action span { overflow-wrap: anywhere; }
+.drui-debt-balance { display: grid; justify-items: end; gap: 2px; }
+.drui-debt-balance > span { display: inline-flex; align-items: baseline; justify-content: flex-end; gap: 5px; }
+.drui-balance-label { max-width: 100%; color: #a3abc0; font-size: 10px; font-weight: 550; line-height: 1.2; text-align: right; white-space: normal; }
+.drui-balance-status { color: #b0b8cc; font-size: 11px; font-weight: 500; line-height: 1.2; }
+.drui-balance-status.is-confirmed { color: #b4c8ff; }
+.drui-payment-dialog:focus-visible { outline: 2px solid #85a5ff; outline-offset: 3px; }
+.drui-debt-row { grid-template-columns: 38px minmax(0,1fr) fit-content(44%); }
+.drui-total-line, .drui-budget-line {grid-template-columns: minmax(0,1fr) fit-content(60%)}
+.drui-dialog-head h2, .drui-choice {overflow-wrap: anywhere}
+@media (max-width: 1023px) {
+  .drui-static-title, .drui-controls [data-expanded="false"] { display: none; }
+  .drui-fold { display: flex; gap: 6px; align-items: center; min-height: 44px; }
+  .drui-fold[aria-expanded="true"] svg {transform: rotate(180deg)}
+  .drui-settings { width: 100%; color: #b9c4da; font-size: 13px; justify-content: space-between; text-align: left; }
+  .drui-controls {padding: 16px 18px 6px}
+  .drui-controls-head {margin-bottom: 4px}
+  .drui-totals-block {margin-top: 0; padding-block: 10px}
+  .drui-extra-block {padding: 10px 0 4px}
+  .drui-budget-line {padding: 8px 0; border: 0; margin: 0; background:none}
+  .drui-extra-block .drui-field-hint {display:none}
+  .drui-range {margin: 4px 0 0}
+  .drui-debt-list {padding-top: 10px}
+  .drui-settings {margin-top: 3px; border-top: 1px solid #252730}
+}
+@media (max-width: 640px) {
+  .drui-header {
+    min-height: 56px;
+    gap: 8px;
+  }
+
+  .drui-header-actions { gap: 4px; }
+  .drui-header-actions button { gap: 6px; padding-right: 9px; padding-left: 9px; }
+  .drui-language-wrap { width: 146px; }
+  .drui-controls { max-width: none; padding: 14px 16px 4px; }
+}
+
+@media (max-width: 760px) {
+  .drui-header { flex-wrap: nowrap; gap: 7px; padding: 4px 0; }
+  .drui-brand { min-height: 40px; gap: 7px; font-size: 14px; }
+  .drui-brand-mark { width: 25px; height: 25px; }
+  .drui-header-actions { flex: 0 0 auto; gap: 3px; }
+  .drui-header-actions button { width: 44px; min-width: 44px; min-height: 44px; gap: 0; padding: 0; }
+  .drui-language-wrap { width: 44px; min-height: 44px; }
+  .drui-language-wrap select { min-height: 44px; padding: 0 20px 0 7px; }
+  .drui-language-wrap > svg { right: 5px; width: 12px; height: 12px; }
+  .drui-language-value { margin-left: 8px; font-size: 13px; }
+  .drui-locale-full { display: none; }
+  .drui-locale-short { display: inline; }
+  .drui-header-text-button span,
+  .drui-header-button.drui-install-button span { display: none; }
+  .drui-header-button.drui-currency-button { width: 61px; min-width: 61px; }
+  .drui-header-button.drui-currency-button { padding: 0 5px; }
+  .drui-header-button.drui-currency-button > svg { width: 12px; height: 12px; }
+  .drui-controls input[type='text'],
+  .drui-dialog input[type='text'],
+  .drui-dialog input[type='search'],
+  .drui-dialog input[type='date'],
+  .drui-controls input[type='date'] { font-size: 16px; }
+  .drui-amount-input { min-width: 0; width: 47%; }
+}
+
+@media (max-width: 360px) {
+  .drui-brand { font-size: 13px; }
+  .drui-brand-mark { width: 22px; height: 22px; }
+  .drui-header-actions button {width: 38px; min-width: 38px;}
+  .drui-header-button.drui-currency-button { width: 56px; min-width: 56px; }
+  .drui-language-wrap { width: 41px; }
+  .drui-controls { padding: 12px 12px 4px; }
+  .drui-debt-count {display:none}
+  .drui-add-button { padding-inline: 7px; font-size: 12px; }
+  .drui-debt-row { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 8px; padding-right: 8px; padding-left: 8px; }
+  .drui-debt-icon { width: 34px; height: 34px; }
+  .drui-debt-quick-actions { gap: 5px; }
+  .drui-debt-action { gap: 5px; padding-inline: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drui-header-actions button,
+  .drui-add-button,
+  .drui-debt-row,
+  .drui-debt-action,
+  .drui-advanced summary > svg {
+    transition: none;
+  }
+}
