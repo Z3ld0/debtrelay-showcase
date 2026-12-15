@@ -29,9 +29,9 @@ async function inspectLayout(p) {
 }
 async function checkFooter(p, name) {
   const signature = p.locator('footer .signature')
-  const author = signature.getByRole('link', {name:'YC - Z3ld0', exact:true})
+  const author = signature.getByRole('link', {name:'Yedi Cojuc', exact:true})
   const year = await p.evaluate(() => new Date().getFullYear())
-  const text = value => `Made by YC - Z3ld0 · ${value}`
+  const text = value => `Made by Yedi Cojuc · ${value}`
   await p.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
   await p.context().setOffline(true)
   for (const locale of locales) {

@@ -71,7 +71,7 @@ export function csv(kind: DocumentType, {scenario: s, results, locale, conversio
   const rules = tracking ? [labels.assumptions,labels.budget,labels.precision,...t.rules.slice(2)] : t.rules
   for (const rule of rules) append(rule)
   append(t.notice)
-  append('DebtRelay · YC - Z3ld0')
+  append('DebtRelay · Yedi Cojuc')
   return '\uFEFF' + lines.join('\r\n') + '\r\n'
 }
 
