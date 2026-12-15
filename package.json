@@ -1,5 +1,6 @@
 {
   "name": "debtrelay",
+  "license": "MIT",
   "version": "1.0.0",
   "description": "DebtRelay · Debt payoff simulator",
   "scripts": {
