@@ -1,26 +1,34 @@
 # DebtRelay
 
-Compare ways to pay off debt using the same budget.
+**English** · [Español](README.es.md) · [Français](README.fr.md)
 
-[Open DebtRelay](https://www.ycojuc.dev/herramientas/debtrelay/) · [Portfolio](https://www.ycojuc.dev/)
+**Compare debt payoff strategies on equal terms.**
 
-Add balances, rates, and minimum payments to compare strategies side by side.
+See how far the same monthly budget goes with different payoff methods before changing your plan.
+
+[Open the app](https://www.ycojuc.dev/herramientas/debtrelay/)
+
+![DebtRelay | Sample workspace](docs/preview.png)
 
 ## What it does
 
-- Compare snowball, avalanche, and a configurable hybrid strategy.
-- Simulate a one-time extra payment without changing your payment history.
-- Record actual payments and see how the remaining plan changes. Results are estimates, not lender quotes.
+- Compare snowball, avalanche and hybrid strategies.
+- Simulate a one-time extra payment without recording it as paid.
+- Log real payments and keep the original projection for comparison.
 
-## Try it locally
+## Run locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Run `npm test` for automated tests or `npm run build` for a static build. The installed web app supports offline use after setup. The interface is available in English, Español and Français, with separate ISO currency choices.
+Verify with `npm test` and `npm run build`.
 
-**Your data stays on your device.** No account or bank connection is required. Local records are optional; encrypted backup files are exported only when you choose.
+## Privacy
 
-Maintained by [Yediel Cojuc](https://www.ycojuc.dev/).
+Inputs stay on your device. No account, bank connection or analytics. The app works offline after its first load.
+
+## Author
+
+Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).

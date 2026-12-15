@@ -48,7 +48,7 @@ function Signature() {
     }
   }, [])
   return <span className="signature" lang="en" translate="no">
-    Made by <a href="https://www.ycojuc.dev/" target="_blank" rel="noopener noreferrer">Yediel Cojuc</a> · Z3ld0 · {year}
+    Made by <a href="https://www.ycojuc.dev/" target="_blank" rel="noopener noreferrer">YC - Z3ld0</a> · {year}
   </span>
 }
 

@@ -20,7 +20,7 @@
     "type": "git",
     "url": "git+https://github.com/Z3ld0/DebtRelay.git"
   },
-  "author": "Yediel Cojuc",
+  "author": "YC - Z3ld0",
   "type": "module",
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
